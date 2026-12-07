@@ -1,4 +1,84 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="theme-color" content="#080808"><title>RAGEMODE : CINEMATIC</title></head>
-<body><div id="app"></div><script type="module" src="/src.js"></script></body></html>
+<!-- RAGEMODE OFFICIAL MERCHANDISE -->
+<section class="merch-section">
+  <h2>RAGEMODE : CINEMATIC</h2>
+  <p class="merch-subtitle">OFFICIAL MERCHANDISE</p>
+
+  <div class="merch-grid">
+    <div class="merch-card">
+      <h3>RAGEMODE X BXUNCE</h3>
+      <p>BLINDBOX EDITION</p>
+    </div>
+
+    <div class="merch-card">
+      <h3>RAGEMODE X DOPPLGANGA</h3>
+      <p>RARE EDITION</p>
+    </div>
+  </div>
+
+  <a
+    class="merch-button"
+    href="YOUR_MERCH_ORDER_LINK"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    EXPLORE MERCHANDISE →
+  </a>
+</section>
+
+<style>
+.merch-section {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.merch-subtitle {
+  letter-spacing: 4px;
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 25px;
+}
+
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.merch-card {
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 25px 12px;
+}
+
+.merch-card h3 {
+  font-size: 15px;
+}
+
+.merch-card p {
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.merch-button {
+  display: inline-block;
+  padding: 14px 25px;
+  border: 1px solid currentColor;
+  color: inherit;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 500px) {
+  .merch-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+  <body><div id="app"></div><script type="module" src="/src.js"></script></body></html>
